@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0321/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新譯薄伽梵母智慧到彼岸心經詮釋
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0022.xml
+    old_id: B07n0022
+hash: sha256:9ebda24ce501ab81e9dcc3347bc48d4bb342ff66560b9e862dfb5e24a07ced33

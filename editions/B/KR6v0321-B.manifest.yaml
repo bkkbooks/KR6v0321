@@ -1,0 +1,108 @@
+canonical_identifier: bkk:krp/KR6v0321/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0321/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新譯薄伽梵母智慧到彼岸心經詮釋
+  identifiers:
+    krp: KR6v0321
+    cbeta: B07n0022
+    cbeta_old_id: B07n0022
+    authorityid: CA0006106
+    json_key: B0022
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0022.xml
+    old_id: B07n0022
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0321_000-B.yaml, hash: 'sha256:9ebda24ce501ab81e9dcc3347bc48d4bb342ff66560b9e862dfb5e24a07ced33'}
+  - {seq: 1, filename: KR6v0321_001-B.yaml, hash: 'sha256:a3447541c55a35851dcacacf7ce57b47d8d5ee544fae429f0eaa4af0cf6768ab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0321_000-B.markers.yaml, hash: 'sha256:114fd46b31e6e420c71b4b28dc56fe4f7eb88b98f919ef6b0becfa742062e68d'}
+  - {seq: 1, role: markers, filename: assets/KR6v0321_001-B.markers.yaml, hash: 'sha256:96fd2f12c6e0118d4b39772e7490e60dba0e744fd2d05831a46ea941285e45a8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 6301
+  label: 新譯薄伽梵母智慧到彼岸心經詮釋
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 緒言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-2
+    span:
+    - body
+    - 883
+    - 883
+  label: 詮釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-3
+    span:
+    - body
+    - 4445
+    - 4445
+  label: 附錄　心經諸譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-4
+    span:
+    - body
+    - 4451
+    - 4451
+  label: 後秦三藏鳩摩羅什譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-5
+    span:
+    - body
+    - 4770
+    - 4770
+  label: 唐三藏玄奘譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-6
+    span:
+    - body
+    - 5044
+    - 5044
+  label: 宋三藏施護譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0321_B_001-mulu-7
+    span:
+    - body
+    - 5724
+    - 5724
+  label: 清康熙據西藏番字舊本譯
+  type: mulu
+  level: 1
+hash: sha256:9a2737f23ee8db436a9908a81196321dd96c8a11c339a0ce6b9c106b5fee7304
