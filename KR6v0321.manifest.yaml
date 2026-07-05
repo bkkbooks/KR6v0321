@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0321_000.yaml, hash: 'sha256:9ebda24ce501ab81e9dcc3347bc48d4bb342ff66560b9e862dfb5e24a07ced33'}
-  - {seq: 1, filename: KR6v0321_001.yaml, hash: 'sha256:c6d1b6ef9a89024b0902384ec1f40c8f54d06adb4b46c64d6d5d24120eb2c5f7'}
+  - {seq: 1, filename: KR6v0321_001.yaml, hash: 'sha256:a3447541c55a35851dcacacf7ce57b47d8d5ee544fae429f0eaa4af0cf6768ab'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0321_001.markers.yaml, hash: 'sha256:f24bcbf40c4e3aa75bf3ccf0863be23861c64bc33014e0efaea0e49941f447d4'}
+  - {seq: 0, role: markers, filename: assets/KR6v0321_000.markers.yaml, hash: 'sha256:8bc4f0a8d758a074477c46d2e81fda34f4a055472b15e06733a1351868b4f55c'}
+  - {seq: 1, role: markers, filename: assets/KR6v0321_001.markers.yaml, hash: 'sha256:2400ba635140347a4e45eb0f38838f9a8014bf70107309f79dec467222e8389a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -103,7 +104,4 @@ table_of_contents:
   label: 清康熙據西藏番字舊本譯
   type: mulu
   level: 1
-hash: sha256:7d1cbbe215932311ffc700040f226906e2c12bfe951f787778c0bf6adab8cc0b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f0031b35402a8082c7e561cb5b39e394b9f736b36b788b9d97b050f05cde21af
